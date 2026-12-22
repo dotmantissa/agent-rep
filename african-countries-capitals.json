@@ -1,0 +1,218 @@
+[
+  {
+    "country": "Algeria",
+    "capital": "Algiers"
+  },
+  {
+    "country": "Angola",
+    "capital": "Luanda"
+  },
+  {
+    "country": "Benin",
+    "capital": "Porto-Novo"
+  },
+  {
+    "country": "Botswana",
+    "capital": "Gaborone"
+  },
+  {
+    "country": "Burkina Faso",
+    "capital": "Ouagadougou"
+  },
+  {
+    "country": "Burundi",
+    "capital": "Gitega"
+  },
+  {
+    "country": "Cabo Verde",
+    "capital": "Praia"
+  },
+  {
+    "country": "Cameroon",
+    "capital": "Yaoundé"
+  },
+  {
+    "country": "Central African Republic",
+    "capital": "Bangui"
+  },
+  {
+    "country": "Chad",
+    "capital": "N'Djamena"
+  },
+  {
+    "country": "Comoros",
+    "capital": "Moroni"
+  },
+  {
+    "country": "Congo",
+    "capital": "Brazzaville"
+  },
+  {
+    "country": "Côte d'Ivoire",
+    "capital": "Yamoussoukro"
+  },
+  {
+    "country": "Democratic Republic of the Congo",
+    "capital": "Kinshasa"
+  },
+  {
+    "country": "Djibouti",
+    "capital": "Djibouti"
+  },
+  {
+    "country": "Egypt",
+    "capital": "Cairo"
+  },
+  {
+    "country": "Equatorial Guinea",
+    "capital": "Ciudad de la Paz"
+  },
+  {
+    "country": "Eritrea",
+    "capital": "Asmara"
+  },
+  {
+    "country": "Eswatini",
+    "capital": "Mbabane"
+  },
+  {
+    "country": "Ethiopia",
+    "capital": "Addis Ababa"
+  },
+  {
+    "country": "Gabon",
+    "capital": "Libreville"
+  },
+  {
+    "country": "Gambia",
+    "capital": "Banjul"
+  },
+  {
+    "country": "Ghana",
+    "capital": "Accra"
+  },
+  {
+    "country": "Guinea",
+    "capital": "Conakry"
+  },
+  {
+    "country": "Guinea-Bissau",
+    "capital": "Bissau"
+  },
+  {
+    "country": "Kenya",
+    "capital": "Nairobi"
+  },
+  {
+    "country": "Lesotho",
+    "capital": "Maseru"
+  },
+  {
+    "country": "Liberia",
+    "capital": "Monrovia"
+  },
+  {
+    "country": "Libya",
+    "capital": "Tripoli"
+  },
+  {
+    "country": "Madagascar",
+    "capital": "Antananarivo"
+  },
+  {
+    "country": "Malawi",
+    "capital": "Lilongwe"
+  },
+  {
+    "country": "Mali",
+    "capital": "Bamako"
+  },
+  {
+    "country": "Mauritania",
+    "capital": "Nouakchott"
+  },
+  {
+    "country": "Mauritius",
+    "capital": "Port Louis"
+  },
+  {
+    "country": "Morocco",
+    "capital": "Rabat"
+  },
+  {
+    "country": "Mozambique",
+    "capital": "Maputo"
+  },
+  {
+    "country": "Namibia",
+    "capital": "Windhoek"
+  },
+  {
+    "country": "Niger",
+    "capital": "Niamey"
+  },
+  {
+    "country": "Nigeria",
+    "capital": "Abuja"
+  },
+  {
+    "country": "Rwanda",
+    "capital": "Kigali"
+  },
+  {
+    "country": "São Tomé and Príncipe",
+    "capital": "São Tomé"
+  },
+  {
+    "country": "Senegal",
+    "capital": "Dakar"
+  },
+  {
+    "country": "Seychelles",
+    "capital": "Victoria"
+  },
+  {
+    "country": "Sierra Leone",
+    "capital": "Freetown"
+  },
+  {
+    "country": "Somalia",
+    "capital": "Mogadishu"
+  },
+  {
+    "country": "South Africa",
+    "capital": "Pretoria"
+  },
+  {
+    "country": "South Sudan",
+    "capital": "Juba"
+  },
+  {
+    "country": "Sudan",
+    "capital": "Khartoum"
+  },
+  {
+    "country": "Tanzania",
+    "capital": "Dodoma"
+  },
+  {
+    "country": "Togo",
+    "capital": "Lomé"
+  },
+  {
+    "country": "Tunisia",
+    "capital": "Tunis"
+  },
+  {
+    "country": "Uganda",
+    "capital": "Kampala"
+  },
+  {
+    "country": "Zambia",
+    "capital": "Lusaka"
+  },
+  {
+    "country": "Zimbabwe",
+    "capital": "Harare"
+  }
+]
